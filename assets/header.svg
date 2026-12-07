@@ -54,8 +54,6 @@
     <text x="43" y="345" fill="#416575" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.3">AI &amp; ML STUDENT</text>
     <circle cx="285" cy="337" r="4" fill="#2a7f86"/>
     <text x="305" y="345" fill="#416575" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.3">SOFTWARE DEVELOPER</text>
-    <circle cx="610" cy="337" r="4" fill="#2a7f86"/>
-    <text x="630" y="345" fill="#416575" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.3">OPEN-SOURCE</text>
   </g>
   <g fill="#2a7f86" opacity=".5">
     <circle cx="930" cy="80" r="3"/><circle cx="970" cy="105" r="2"/><circle cx="1000" cy="65" r="3"/>
