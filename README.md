@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/header.svg" alt="Vegiraju Mahaveer Varma — AI & ML Student, Software Developer, Open-Source Contributor" width="100%" />
+
 # Vegiraju Mahaveer Varma
 
 **AI & ML Student · Software Developer · Open-Source Contributor**
