@@ -26,18 +26,7 @@ I'm a B.Tech Computer Science student specializing in Artificial Intelligence & 
 | **Embedded** | ![ATmega328P](https://img.shields.io/badge/ATmega328P-e8f1f5?style=flat-square&logoColor=24566b) ![Robotics](https://img.shields.io/badge/Robotics-e8f1f5?style=flat-square&logoColor=24566b) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-e8f1f5?style=flat-square&logo=git&logoColor=24566b) ![GitHub](https://img.shields.io/badge/GitHub-e8f1f5?style=flat-square&logo=github&logoColor=24566b) ![VS Code](https://img.shields.io/badge/VS_Code-e8f1f5?style=flat-square&logo=visualstudiocode&logoColor=24566b) ![Jupyter](https://img.shields.io/badge/Jupyter-e8f1f5?style=flat-square&logo=jupyter&logoColor=24566b) ![Android Studio](https://img.shields.io/badge/Android_Studio-e8f1f5?style=flat-square&logo=androidstudio&logoColor=24566b) |
 
-## Projects
 
-<div align="center">
-
-| Project | What it does |
-| --- | --- |
-| [**ML-Guard**](https://github.com/VegirajuMahaveerVarma/ML-Guard) | A Python library for testing ML prediction reliability and robustness. |
-| [**ChangeScope**](https://github.com/VegirajuMahaveerVarma/ChangeScope) | Analyzes Git changes and identifies potentially impacted code and tests. |
-| [**ACTIFY**](https://github.com/VegirajuMahaveerVarma/ACTIFY) | A mobile-first app exploring AI-assisted task capture and action planning. |
-| [**TravelMateAI**](https://github.com/VegirajuMahaveerVarma/TravelMateAI) | A hackathon project for AI-assisted travel planning. |
-| [**Vanam**](https://github.com/VegirajuMahaveerVarma/Vanam) | An offline-first AI field guide concept. |
-| [**DocuCraft**](https://github.com/VegirajuMahaveerVarma/DocuCraft) | An Android-first document productivity project. |
 
 </div>
 
