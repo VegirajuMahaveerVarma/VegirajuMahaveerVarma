@@ -45,7 +45,7 @@ I'm a B.Tech Computer Science student specializing in Artificial Intelligence & 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VegirajuMahaveerVarma&show_icons=true&include_all_commits=true&show=stars,commits,prs,issues&hide_border=true&bg_color=ffffff&title_color=24566b&text_color=334155&icon_color=2a7f86)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=VegirajuMahaveerVarma&show_icons=true&include_all_commits=true&hide_border=true&bg_color=ffffff&title_color=24566b&text_color=334155&icon_color=2a7f86)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=VegirajuMahaveerVarma&hide_border=true&background=ffffff&ring=2a7f86&fire=2a7f86&currStreakLabel=24566b&sideLabels=24566b&currStreakNum=334155&sideNums=334155&dates=64748b)
 
