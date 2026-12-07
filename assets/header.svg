@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Vegiraju Mahaveer Varma — AI and ML Developer</title>
+  <desc id="desc">A light navy and teal technology banner with abstract neural connections and geometric waves.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".58" stop-color="#f2f8fa"/>
+      <stop offset="1" stop-color="#e4f0f3"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a7f86" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#24566b" stop-opacity=".17"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#24566b"/>
+      <stop offset="1" stop-color="#2a7f86"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#24566b" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1500" height="500" rx="30" fill="url(#bg)"/>
+  <rect width="1500" height="500" rx="30" fill="url(#grid)"/>
+  <path d="M0 390C230 320 360 475 620 405S1030 275 1500 365V500H0Z" fill="url(#wave)"/>
+  <path d="M0 430C280 350 420 490 720 425S1120 325 1500 405" fill="none" stroke="#2a7f86" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M0 455C260 380 460 510 760 450S1180 355 1500 430" fill="none" stroke="#24566b" stroke-opacity=".13" stroke-width="2"/>
+  <g fill="none" stroke="#2a7f86" stroke-opacity=".35" stroke-width="2">
+    <path d="M1050 110L1165 170L1280 95L1390 155L1460 90"/>
+    <path d="M1100 275L1200 215L1310 280L1415 225L1480 270"/>
+    <path d="M1165 170L1200 215M1280 95L1310 280M1390 155L1415 225"/>
+    <path d="M1035 350L1120 300L1200 350L1290 320"/>
+  </g>
+  <g fill="#ffffff" stroke="#2a7f86" stroke-width="3">
+    <circle cx="1050" cy="110" r="7"/><circle cx="1165" cy="170" r="8"/>
+    <circle cx="1280" cy="95" r="7"/><circle cx="1390" cy="155" r="8"/>
+    <circle cx="1460" cy="90" r="6"/><circle cx="1100" cy="275" r="6"/>
+    <circle cx="1200" cy="215" r="8"/><circle cx="1310" cy="280" r="7"/>
+    <circle cx="1415" cy="225" r="8"/><circle cx="1480" cy="270" r="6"/>
+    <circle cx="1035" cy="350" r="6"/><circle cx="1120" cy="300" r="7"/>
+    <circle cx="1200" cy="350" r="6"/><circle cx="1290" cy="320" r="7"/>
+  </g>
+  <g transform="translate(1120 65)" opacity=".9">
+    <rect x="0" y="0" width="250" height="250" rx="32" fill="#ffffff" fill-opacity=".55" stroke="#2a7f86" stroke-opacity=".16"/>
+    <path d="M48 75H94L125 45L156 75H202M48 125H85L125 165L165 125H202M125 45V165" fill="none" stroke="url(#accent)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="75" r="8" fill="#2a7f86"/><circle cx="202" cy="75" r="8" fill="#24566b"/>
+    <circle cx="48" cy="125" r="8" fill="#24566b"/><circle cx="202" cy="125" r="8" fill="#2a7f86"/>
+    <circle cx="125" cy="45" r="9" fill="#2a7f86"/><circle cx="125" cy="165" r="9" fill="#24566b"/>
+  </g>
+  <g transform="translate(105 0)">
+    <rect x="0" y="117" width="7" height="190" rx="3.5" fill="url(#accent)"/>
+    <text x="42" y="195" fill="#183f52" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="1.2">VEGIRAJU</text>
+    <text x="42" y="265" fill="#183f52" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="1.2">MAHAVEER VARMA</text>
+    <rect x="43" y="294" width="110" height="5" rx="2.5" fill="#2a7f86"/>
+    <text x="43" y="345" fill="#416575" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.3">AI &amp; ML STUDENT</text>
+    <circle cx="285" cy="337" r="4" fill="#2a7f86"/>
+    <text x="305" y="345" fill="#416575" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.3">SOFTWARE DEVELOPER</text>
+    <circle cx="610" cy="337" r="4" fill="#2a7f86"/>
+    <text x="630" y="345" fill="#416575" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="2.3">OPEN-SOURCE</text>
+  </g>
+  <g fill="#2a7f86" opacity=".5">
+    <circle cx="930" cy="80" r="3"/><circle cx="970" cy="105" r="2"/><circle cx="1000" cy="65" r="3"/>
+    <circle cx="870" cy="150" r="2"/><circle cx="920" cy="185" r="3"/><circle cx="980" cy="230" r="2"/>
+  </g>
+</svg>
