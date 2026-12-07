@@ -1,32 +1,67 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Mahaveer Varma" width="100%">
+<img src="assets/header.svg" alt="Mahaveer Varma — AI/ML and Software Developer" width="100%">
 
-[![Email](https://img.shields.io/badge/Email-Contact-4de0c7?style=for-the-badge&logo=gmail&logoColor=black)](mailto:mahaveervarma.vegiraju@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vegirajumahaveervarma/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VegirajuMahaveerVarma)
+<p>
+  <a href="mailto:mahaveervarma.vegiraju@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/vegirajumahaveervarma/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/VegirajuMahaveerVarma"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-![Status](https://img.shields.io/badge/🟢_Open_to_internships_and_jobs-0f3d3a?style=flat-square)
+<img src="https://img.shields.io/badge/OPEN_TO-INTERNSHIP_OPPORTUNITIES-DCFCE7?style=flat-square&logo=handshake&logoColor=166534" alt="Open to internship opportunities">
+
+<p><em>Building useful things at the intersection of software, machine learning, and AI.</em></p>
 
 </div>
 
 ---
 
-### 🧭 About Me
-I'm a **Computer Science and Engineering** student specializing in **Artificial Intelligence & Machine Learning**. I learn by building projects around specific concepts and technologies, because it shows me how things really work behind the scenes.
+## ✦ A little about me
+
+I'm a **B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning**, with a foundation in automation and robotics.
+
+I enjoy turning ideas into working software — from experimenting with machine-learning systems to building practical developer tools and mobile applications. I learn by building, testing, breaking things, and improving them.
+
+**What I care about:** thoughtful engineering, useful products, reproducible experiments, and technology that solves real problems.
 
 ---
 
-### 🌱 Currently Learning
-Exploring how modern AI systems work by building around them.
+## 🧭 What I am focused on
 
-**LLMs** — understanding how large language models behave and where they break.
-**AI Agents** — planning, tool use and multi-step workflows.
-**RAG** — grounding LLM answers in real documents.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Applied AI & ML
+Exploring how models behave in real applications, with an interest in evaluation, reliability, and practical deployment.
+
+</td>
+<td width="50%" valign="top">
+
+### LLM Engineering
+Learning to build grounded and useful LLM applications with retrieval-augmented generation, tool use, and agent workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Developer Tools
+Building tools that make software development, testing, and debugging more understandable and reliable.
+
+</td>
+<td width="50%" valign="top">
+
+### Product Engineering
+Interested in clean architecture, local-first software, privacy-conscious apps, and thoughtful user experiences.
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 | Category | Stack |
 | --- | --- |
@@ -38,24 +73,110 @@ Exploring how modern AI systems work by building around them.
 
 ---
 
-### 🚀 Projects
+## ✨ Selected projects
 
-| Project | Briefing | Stack | Status |
-| --- | --- | --- | --- |
-| [**Skillgap-Intelligence-System**](https://github.com/VegirajuMahaveerVarma/skillgap-intelligence-system) | An intelligent system that helps users identify skill gaps and see what to learn next. | `Python` `HTML` | 🟢 Active |
-| [**Campus-Services-Management-System**](https://github.com/VegirajuMahaveerVarma/Campus-Services-Management-System) | A platform to organize and manage campus services for students and staff. | `TypeScript` | 🟢 Active |
-| [**Habit-Tracker**](https://github.com/VegirajuMahaveerVarma/Habit-Tracker) | A mobile app for building and tracking daily habits. | `Dart` | 🟢 Active |
-| [**Dam-Monitoring-and-Alert-System**](https://github.com/VegirajuMahaveerVarma/Dam-Monitoring-and-Alert-System) | Diploma final-year project. A real-time dam water-level monitoring and alert system built on the ATmega328P. | `C++` `Embedded` | 🟢 Active |
+A few things I have been building and exploring.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [ML-Guard](https://github.com/VegirajuMahaveerVarma/ML-Guard)
+**Reliability checks for machine-learning models.**
+A local-first Python library for testing prediction stability and robustness under controlled input changes, with reproducible regression cases.
+
+`Python` `ML Testing` `Reliability`
+
+</td>
+<td width="50%" valign="top">
+
+### [ChangeScope](https://github.com/VegirajuMahaveerVarma/ChangeScope)
+**Understand the impact of code changes.**
+A developer tool that analyzes Git changes, traces code relationships, and surfaces potentially affected modules and candidate tests.
+
+`Python` `AST` `Developer Tools`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [ACTIFY](https://github.com/VegirajuMahaveerVarma/ACTIFY)
+**Turn scattered inputs into clear next actions.**
+A mobile-first action-intelligence app exploring AI-assisted task capture, prioritization, and planning.
+
+`Flutter` `FastAPI` `Gemini`
+
+</td>
+<td width="50%" valign="top">
+
+### [TravelMateAI](https://github.com/VegirajuMahaveerVarma/TravelMateAI)
+**An AI companion for connected journeys.**
+A hackathon project that uses Gemma 4 to turn natural-language travel requests into structured journey plans and a demo booking flow.
+
+`React` `Node.js` `Gemma 4`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [Vanam](https://github.com/VegirajuMahaveerVarma/Vanam)
+**An offline AI field guide.**
+A local-first nature companion concept combining on-device identification, confidence-aware results, and field notes.
+
+`Android` `Kotlin` `On-device AI`
+
+</td>
+<td width="50%" valign="top">
+
+### [DocuCraft](https://github.com/VegirajuMahaveerVarma/DocuCraft)
+**A workspace for everyday document workflows.**
+An Android-first app concept for scanning, organizing, creating, and working with documents, guided by local-first and privacy-conscious principles.
+
+`Android` `Mobile Development`
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://github.com/VegirajuMahaveerVarma?tab=repositories"><strong>Explore more repositories →</strong></a></p>
+
 ---
 
-### 🐍 Contributions
+## 📊 GitHub at a glance
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VegirajuMahaveerVarma/VegirajuMahaveerVarma/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VegirajuMahaveerVarma/VegirajuMahaveerVarma/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/VegirajuMahaveerVarma/VegirajuMahaveerVarma/output/github-contribution-grid-snake-dark.svg">
-</picture>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VegirajuMahaveerVarma&show_icons=true&hide_border=true&bg_color=ffffff&title_color=2563eb&text_color=334155&icon_color=0d9488&include_all_commits=true&count_private=true" alt="GitHub stats including total stars">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VegirajuMahaveerVarma&layout=compact&hide_border=true&bg_color=ffffff&title_color=2563eb&text_color=334155" alt="Most used languages">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=VegirajuMahaveerVarma&hide_border=true&background=ffffff&ring=2563eb&fire=0d9488&currStreakLabel=2563eb&sideLabels=334155&dates=64748b" alt="GitHub contribution streak">
+
+</div>
+
+> **Total Stars** are included in the GitHub statistics card above.
+
+---
+
+## 🌱 Currently exploring
+
+- **LLMs & RAG** — retrieval, grounding, evaluation, and useful document-aware applications.
+- **AI Agents** — tool calling, structured workflows, and reliable execution.
+- **ML Reliability** — robustness testing, regression checks, and model behavior evaluation.
+
+---
+
+## 🤝 Let us connect
+
+I'm interested in learning from other builders, contributing to open source, collaborating on meaningful projects, and exploring internship opportunities.
+
+<div align="center">
+
+<a href="mailto:mahaveervarma.vegiraju@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/vegirajumahaveervarma/">LinkedIn</a> · <a href="https://github.com/VegirajuMahaveerVarma">GitHub</a>
+
+<br><br>
+<sub>Thanks for stopping by. Keep building, keep learning.</sub>
 
 </div>
