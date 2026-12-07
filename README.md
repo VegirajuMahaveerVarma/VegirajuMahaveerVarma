@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Vegiraju Mahaveer Varma — AI & ML Student, Software Developer, Open-Source Contributor" width="100%" />
-
-# Vegiraju Mahaveer Varma
-
-**AI & ML Student · Software Developer · Open-Source Contributor**
+<img src="assets/header.svg" alt="Vegiraju Mahaveer Varma — AI & ML Student and Software Developer" width="100%" />
 
 Building practical software, machine-learning systems, and developer tools.
 
