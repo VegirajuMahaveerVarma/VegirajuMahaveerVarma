@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Vegiraju Mahaveer Varma — AI & ML Student and Software Developer" width="100%" />
+<img src="assets/header-v2.svg" alt="Vegiraju Mahaveer Varma — AI & ML Student and Software Developer" width="100%" />
 
 Building practical software, machine-learning systems, and developer tools.
 
